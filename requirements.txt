@@ -1,0 +1,12 @@
+# Dependency names from the executed notebook; exact historical versions were not captured.
+# Designed for Google Colab (google.colab.files is provided by Colab).
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+tensorflow
+joblib
+threadpoolctl
+ipython

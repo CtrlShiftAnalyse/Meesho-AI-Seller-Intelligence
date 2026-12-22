@@ -1,0 +1,5 @@
+Scenario,Top Group Size,Overlap with Balanced,Balanced Top Group Retained (%)
+Balanced,99,99,100.0
+Quality_Focused,99,89,89.8989898989899
+Assortment_Focused,99,77,77.77777777777779
+Without_Catalogue,99,87,87.87878787878788

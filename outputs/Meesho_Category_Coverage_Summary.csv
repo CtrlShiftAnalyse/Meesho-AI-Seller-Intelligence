@@ -1,0 +1,37 @@
+category_id,category_name,Observed_Sellers,Scored_Sellers,Priority_Sellers,Original_Sampled_Products,Not_Scored_Sellers,Scoring_Coverage (%),Category_Coverage_Status
+3tm,Cookware Bakeware,20,19,1,20,1,95.0,Broader Within-Sample Comparison
+1hvw,Trolley Travel Bags,19,19,7,20,0,100.0,Broader Within-Sample Comparison
+6747,Drawing And Painting Kits,20,18,7,20,2,90.0,Broader Within-Sample Comparison
+672t,Kitchen Storage Organisers,18,18,5,20,0,100.0,Broader Within-Sample Comparison
+1oof,Women Handbags,18,18,4,20,0,100.0,Broader Within-Sample Comparison
+3jm,Bedsheets,19,17,1,20,2,89.47368421052632,Broader Within-Sample Comparison
+4ah,Dresses Women,19,17,1,20,2,89.47368421052632,Broader Within-Sample Comparison
+3le,Frocks Girls,18,17,4,20,1,94.44444444444444,Broader Within-Sample Comparison
+2meg,Men Analog Watches,18,17,3,20,1,94.44444444444444,Broader Within-Sample Comparison
+3iy,Sarees,18,17,1,19,1,94.44444444444444,Broader Within-Sample Comparison
+3j0,Women Kurtis,20,17,0,20,3,85.0,Broader Within-Sample Comparison
+1hdk,Artificial Flowers And Plants,17,16,3,20,1,94.11764705882352,Broader Within-Sample Comparison
+3jq,Shirts Men,17,16,0,20,1,94.11764705882352,Broader Within-Sample Comparison
+3lq,Gold Mangalsutra Pendants,16,15,5,19,1,93.75,Broader Within-Sample Comparison
+6769,Notebooks Writing Pads Diaries,16,15,7,20,1,93.75,Broader Within-Sample Comparison
+9tk,Toys,18,15,4,20,3,83.33333333333334,Broader Within-Sample Comparison
+rsk,Casual Sneakers Men,14,14,0,20,0,100.0,Broader Within-Sample Comparison
+673h,Curtain Accessories,17,14,4,20,3,82.35294117647058,Broader Within-Sample Comparison
+67d0,Hair Care,16,14,7,20,2,87.5,Broader Within-Sample Comparison
+67cp,Lip Care Makeup,16,14,8,20,2,87.5,Broader Within-Sample Comparison
+1nsl,Pendant Necklace,16,14,4,20,2,87.5,Broader Within-Sample Comparison
+6jp,Cargo Trousers Men,15,13,0,20,2,86.66666666666667,Broader Within-Sample Comparison
+9pb,Dry Fruits,13,13,2,20,0,100.0,Broader Within-Sample Comparison
+673w,Yoga,13,13,1,20,0,100.0,Broader Within-Sample Comparison
+673f,Home Kitchen Appliances,13,12,6,20,1,92.3076923076923,Broader Within-Sample Comparison
+3nw,Jeans Men,13,12,0,20,1,92.3076923076923,Broader Within-Sample Comparison
+1hlq,Men Digital Watches,14,12,1,20,2,85.71428571428571,Broader Within-Sample Comparison
+3nv,Sweatshirts Men,11,11,1,20,0,100.0,Broader Within-Sample Comparison
+3wy,Face Wash,13,10,7,20,3,76.92307692307693,Broader Within-Sample Comparison
+8gc,Trimmers,9,9,0,20,0,100.0,Broader Within-Sample Comparison
+9mp,Unisex Perfumes,14,9,2,19,5,64.28571428571429,Broader Within-Sample Comparison
+8d7,Wireless Earphones,10,9,3,19,1,90.0,Broader Within-Sample Comparison
+9ox,Power Banks,9,8,0,20,1,88.88888888888889,Broader Within-Sample Comparison
+ap6,Wall Chargers,9,8,1,20,1,88.88888888888889,Broader Within-Sample Comparison
+9ub,Speakers,8,7,0,20,1,87.5,Broader Within-Sample Comparison
+dmb,Standard Wall Clocks,9,7,0,20,2,77.77777777777779,Broader Within-Sample Comparison

@@ -1,0 +1,10 @@
+Model,Method,Configuration,K,Mean Seed ARI,ARI Standard Deviation,Minimum Seed ARI,Maximum Seed ARI
+Common Core Model,Autoencoder + K-Means,AE_02,2,0.41064689583464875,0.5279968466837025,-0.019225288817765307,1.0
+Common Core Model,K-Means,Original Features,4,0.9615207333537334,0.03332416470896281,0.9421837228041902,1.0
+Common Core Model,PCA + K-Means,PCA_2,3,1.0,0.0,1.0,1.0
+Core Primary,Autoencoder + K-Means,AE_01,2,0.4574463702949673,0.40174046142927455,-0.0027384935228295148,0.7382124312840224
+Core Primary,K-Means,Original Features,2,1.0,0.0,1.0,1.0
+Core Primary,PCA + K-Means,PCA_2,2,0.9743256801143262,0.04446922649176288,0.9229770403429788,1.0
+Enriched Model,Autoencoder + K-Means,AE_05,2,0.4605938043814443,0.18791600314702578,0.2601424290271646,0.632769883493838
+Enriched Model,K-Means,Original Features,2,1.0,0.0,1.0,1.0
+Enriched Model,PCA + K-Means,PCA_1,2,1.0,0.0,1.0,1.0

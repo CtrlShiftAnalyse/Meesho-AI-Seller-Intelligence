@@ -87,6 +87,18 @@ The global top group retained 89/99 candidates in the quality-focused scenario, 
 
 Generative AI assisted with troubleshooting, workflow suggestions, code and documentation. The author executed and examined the outputs. The separate Gemini notebook is exploratory and contains failed attempts; use the final notebook for results. The sample is non-random, marketplace metrics are proxies, reported catalogue sizes may be capped (1,000+), seller identities and counts may conflict, and the enriched population has narrower coverage. Rating counts are not sales counts. Missing revenue, conversion, profitability, returns, fulfillment and actual brand outcomes prevent predictive or causal conclusions. Some category-to-product matches have limited evidence. Cross-population cluster agreement is low, and the models should not be treated as interchangeable. Proposed outreach requires manual commercial and operational diligence.
 
+## AI Prompt Engineering & Transparency
+
+This project leverages Generative AI for business problem
+identification, data acquisition, troubleshooting, feature
+engineering, machine learning, model validation and
+business intelligence.
+
+The complete phase-wise prompt engineering log is
+available here:
+
+[AI Prompt Engineering Log](PROMPTS.md)
+
 Raw data and seller-level reports are included for academic review. Public availability of page contents does not automatically establish redistribution rights; confirm relevant permissions before making these files or the notebook's embedded outputs public. Use a private repository with authorized faculty access if uncertain. Do not publish credentials or personal information.
 
 See [references](documentation/REFERENCES.md).
